@@ -1,0 +1,34 @@
+/mnt/virtual-machines/arduino/user/DS18B20_Check/build/core/WMath.cpp.o: \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32/WMath.cpp \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_system/include/esp_system.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_err.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_libc/platform_include/stdio.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_compiler.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_attr.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_assert.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_bit_defs.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_idf_version.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32/esp32-hal-log.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_timer/include/esp_timer.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_hw_support/etm/include/esp_etm.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/hal/include/hal/etm_types.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/soc/esp32c6/include/soc/soc_caps.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/soc/include/soc/soc_caps_eval.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/soc/esp32c6/include/soc/clk_tree_defs.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_rom/esp32c6/include/esp32c6/rom/ets_sys.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_rom/include/esp_rom_sys.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/soc/esp32c6/include/soc/reset_reasons.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_config.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_level.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_assert.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_color.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_buffer.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_timestamp.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_write.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_format.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_args.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_macros.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_attr.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_private/log_attr.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_hw_support/include/esp_random.h

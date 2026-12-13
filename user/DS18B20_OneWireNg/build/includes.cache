@@ -1,0 +1,550 @@
+[
+  {
+    "added_include_path": "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32"
+  },
+  {
+    "added_include_path": "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6"
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "OneWireNg_CurrentPlatform.h"
+  },
+  {
+    "added_include_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src"
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/sketch/DS18B20_OneWireNg.ino.cpp.merged.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/OneWireNg.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/OneWireNg.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/OneWireNg.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/OneWireNg.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/OneWireNg_BitBang.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/OneWireNg_BitBang.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/OneWireNg_BitBang.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/OneWireNg_BitBang.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/drivers/DSTherm.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/drivers/DSTherm.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/drivers/DSTherm.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/drivers/DSTherm.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/OneWireNg_ArduinoIdfESP32.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/OneWireNg_ArduinoIdfESP32.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/OneWireNg_ArduinoIdfESP32.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/OneWireNg_ArduinoIdfESP32.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/OneWireNg_ArduinoIdfESP8266.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/OneWireNg_ArduinoIdfESP8266.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/OneWireNg_ArduinoIdfESP8266.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/OneWireNg_ArduinoIdfESP8266.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/OneWireNg_PicoRP2040PIO.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/OneWireNg_PicoRP2040PIO.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/OneWireNg_PicoRP2040PIO.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/OneWireNg_PicoRP2040PIO.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/Platform_Delay.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/Platform_Delay.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/Platform_Delay.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/Platform_Delay.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/Platform_TimeCritical.cpp",
+      "depfile_path": "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/Platform_TimeCritical.cpp.libsdetect.d"
+    },
+    "compile_task": {
+      "args": [
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp-rv32/2512/bin/riscv32-esp-elf-g++",
+        "-c",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=160000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32C6_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32C6_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32c6\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"linux\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32c6\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_USB_MODE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/defines",
+        "-I/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg",
+        "-iprefix",
+        "/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/",
+        "@/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/flags/includes",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32",
+        "-I/mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/variants/esp32c6",
+        "-I/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/build_opt.h",
+        "@/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/file_opts",
+        "/mnt/virtual-machines/arduino/user/libraries/OneWireNg/src/platform/Platform_TimeCritical.cpp",
+        "-o",
+        "/dev/null",
+        "-MMD",
+        "-MF",
+        "/mnt/virtual-machines/arduino/user/DS18B20_OneWireNg/build/libraries/OneWireNg/platform/Platform_TimeCritical.cpp.libsdetect.d"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  }
+]

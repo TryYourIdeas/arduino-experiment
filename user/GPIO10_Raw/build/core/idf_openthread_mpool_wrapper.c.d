@@ -1,0 +1,32 @@
+/mnt/virtual-machines/arduino/user/GPIO10_Raw/build/core/idf_openthread_mpool_wrapper.c.o: \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/hardware/esp32/4.0.0/cores/esp32/idf_openthread_mpool_wrapper.c \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/soc/esp32c6/include/soc/soc_caps.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/soc/include/soc/soc_caps_eval.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/qio_qspi/include/sdkconfig.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_libc/platform_include/assert.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/heap/include/esp_heap_caps.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/heap/include/multi_heap.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_err.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_libc/platform_include/stdio.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_compiler.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_attr.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_assert.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_rom/include/esp_rom_sys.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/soc/esp32c6/include/soc/reset_reasons.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_config.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_level.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_assert.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_color.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_buffer.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_timestamp.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_write.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_format.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_args.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/esp_common/include/esp_macros.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_log_attr.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/log/include/esp_private/log_attr.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/openthread/openthread/include/openthread/instance.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/openthread/openthread/include/openthread/error.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/openthread/openthread/include/openthread/platform/toolchain.h \
+ /mnt/virtual-machines/arduino/expressif/data/packages/esp32/tools/esp32c6-libs/4.0.0/include/openthread/openthread/include/openthread/platform/messagepool.h

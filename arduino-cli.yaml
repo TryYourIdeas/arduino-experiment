@@ -1,0 +1,6 @@
+board_manager:
+    additional_urls: []
+directories:
+    data: /mnt/virtual-machines/arduino/data
+    downloads: /mnt/virtual-machines/arduino/downloads
+    user: /mnt/virtual-machines/arduino/user
